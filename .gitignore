@@ -25,4 +25,3 @@ yarn-error.log*
 .netlify
 
 .env.*.local
-config.bat
